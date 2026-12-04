@@ -58,17 +58,6 @@ Tempo: 3.81M
 
 
 
-# FINAL DASHBOARDS:
-
-
-
-# DASHBOARD 1: SALES ANALYSIS
-
-# PROFIT ANALYSIS:
-
-# DEMOGRAPHICS ANALYSIS
- 
-# DASHBOARD
 
 
 <h1 align="center">Dashboard</h1>
